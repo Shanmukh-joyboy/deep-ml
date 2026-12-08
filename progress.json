@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:03:15.710Z",
+  "generated_at": "2026-12-08T11:02:00.355Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -61,6 +61,17 @@
       "path": "math/0409-schur-complements-and-the-partitioned-inverse",
       "first_solved_at": "2026-12-08T09:03:15.045Z",
       "last_pushed_at": "2026-12-08T09:03:15.045Z"
+    },
+    "math:8": {
+      "kind": "math",
+      "id": "8",
+      "title": "Vector Norms and Linear Independence",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/8",
+      "path": "math/0008-vector-norms-and-linear-independence",
+      "first_solved_at": "2026-12-08T11:01:58.544Z",
+      "last_pushed_at": "2026-12-08T11:01:58.544Z"
     }
   }
 }
