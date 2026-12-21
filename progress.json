@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:43:11.398Z",
+  "generated_at": "2026-12-21T09:53:36.119Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -248,6 +248,19 @@
       "last_pushed_at": "2026-12-11T09:43:11.565Z",
       "language": "python",
       "lines": 49
+    },
+    "intuition:the-shadow": {
+      "kind": "intuition",
+      "id": "the-shadow",
+      "title": "The shadow",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/the-shadow",
+      "path": "intuition/the-shadow-the-shadow",
+      "first_solved_at": "2026-12-21T09:53:35.953Z",
+      "last_pushed_at": "2026-12-21T09:53:35.953Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
