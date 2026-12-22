@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:43:28.390Z",
+  "generated_at": "2026-12-22T10:44:21.636Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -591,6 +591,19 @@
       "path": "problems/1106-top-n-with-limit",
       "first_solved_at": "2026-12-22T10:43:27.121Z",
       "last_pushed_at": "2026-12-22T10:43:27.121Z",
+      "language": "sql",
+      "lines": 4
+    },
+    "problem:1107": {
+      "kind": "problem",
+      "id": "1107",
+      "title": "Count rows per group",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1107",
+      "path": "problems/1107-count-rows-per-group",
+      "first_solved_at": "2026-12-22T10:44:20.963Z",
+      "last_pushed_at": "2026-12-22T10:44:20.963Z",
       "language": "sql",
       "lines": 4
     }
