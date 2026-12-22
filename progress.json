@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:47:52.689Z",
+  "generated_at": "2026-12-22T10:53:18.132Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -643,6 +643,19 @@
       "path": "problems/1112-delete-duplicate-emails-keeping-one",
       "first_solved_at": "2026-12-22T10:47:51.852Z",
       "last_pushed_at": "2026-12-22T10:47:51.852Z",
+      "language": "sql",
+      "lines": 3
+    },
+    "problem:2217": {
+      "kind": "problem",
+      "id": "2217",
+      "title": "Filter Rows with WHERE, Then Groups with HAVING",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/2217",
+      "path": "problems/2217-filter-rows-with-where-then-groups-with-having",
+      "first_solved_at": "2026-12-22T10:53:16.707Z",
+      "last_pushed_at": "2026-12-22T10:53:16.707Z",
       "language": "sql",
       "lines": 3
     }
