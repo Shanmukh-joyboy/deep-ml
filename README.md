@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**39** solved · 17 problems · 0 labs · 9 math · 13 intuition
+**40** solved · 17 problems · 0 labs · 9 math · 14 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -54,6 +54,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Colors into numbers](https://www.deep-ml.com/intuition/colors-into-numbers) | easy | 2026-12-22 | [solution](intuition/colors-into-numbers-colors-into-numbers) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-22 | [solution](intuition/fair-share-fair-share) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-22 | [solution](intuition/grade-calculator-grade-calculator) |
+| [Grading its own homework](https://www.deep-ml.com/intuition/grading-its-own-homework) | easy | 2026-12-22 | [solution](intuition/grading-its-own-homework-grading-its-own-homework) |
 | [How much does it stretch?](https://www.deep-ml.com/intuition/how-much-stretch) | easy | 2026-12-08 | [solution](intuition/how-much-stretch-how-much-does-it-stretch) |
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-22 | [solution](intuition/how-spread-out-how-spread-out) |
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-10 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
